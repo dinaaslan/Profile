@@ -21,11 +21,14 @@
             <div class="user-card">
                 <div class="top"></div>
                 <div class="content"> 
-                    <div class=”name”><img src="/icons/account.png" alt="profile pic" class="profile-pic">Jane Doe</div>
-                    <div class=”location”><img src ="icons/pin.webp" class="icons">Seattle</div> 
-                    <div class=”describtion”> Developer | Engineer | Problem Solver</div> 
-                    <div class=”describtion-2>Master of shadows and the Internet</div> 
-                    <div class=”settings”><img src="icons/setting.png" class="icons">edit profile</div>   
+                    <div class=”name”>
+                        <img src="/icons/account.png" alt="profile pic" class="profile-pic">
+                        <span class="user-name">Jane Doe</span>
+                    </div>
+                    <p class=”location”><img src ="icons/pin.webp" class="icons">Seattle</p> 
+                    <p class=”describtion”> Developer | Engineer | Problem Solver</p> 
+                    <p class=”describtion-2>Master of shadows and the Internet</p> 
+                    <div class=”settings” onclick="ChangeName (this)"><img src="icons/setting.png" class="icons">edit profile</div>   
                 </div>
         </div>
         <div class="education-card">
@@ -43,13 +46,13 @@
             <div class="connection-request">
                 <div class="name">
                     <p><img src="/icons/account.png" alt="profile pic" class="profile-pic2">Todd E</p>
-                    <button>✓</button>
-                    <button>✖</button>
+                    <button class= "btn" onclick="removeRequest(this)">✓</button>
+                    <button class= "btn" onclick="removeRequest(this)">✖</button>
                 </div>
                 <div class="name">
                     <p><img src="/icons/account.png" alt="profile pic" class="profile-pic2">Phil K</p>
-                    <button>✓</button>
-                    <button>✖</button>
+                    <button class= "btn" onclick="removeRequest(this)">✓</button>
+                    <button class= "btn" onclick="removeRequest(this)">✖</button>
                 </div>
             </div>
         </div>    
@@ -63,6 +66,7 @@
                 </div>
                 <div class="view-more">View More</div>
             </div>
-    </div>       
+    </div>  
+    <script src="main.js"></script>     
 </body>
 </html>
